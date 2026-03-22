@@ -1,0 +1,208 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Space+Grotesk:wght@300..700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--font-body);
+}
+
+:root {
+  --font-heading: 'Space Grotesk', sans-serif;
+  --font-body: 'Manrope', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #f1fbff;
+  line-height: 1.5;
+}
+
+.team img {
+  object-fit: cover;
+  aspect-ratio: 1/1;
+  width: 5rem;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+}
+
+.section-padding {
+  padding: 6.2rem 0;
+}
+
+
+/* sections */
+
+.navbar-brand {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.5625rem;
+  letter-spacing: 2px;
+}
+
+.navbar-nav a {
+  font-size: 0.9375rem;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.navbar-nav .nav-link.active,
+.navbar-nav a:hover {
+  color: #ffca2c;
+}
+
+.navbar-light .navbar-brand:focus,
+.navbar-light .navbar-brand:hover {
+  color: #000;
+}
+
+.navbar-light .navbar-nav .navbar-link {
+  color: #000;
+}
+
+.w-100 {
+  height: 100vh;
+}
+
+.carousel-item {
+  height: 100vh;
+  min-height: 18.75rem;
+}
+
+.carousel-item img {
+  aspect-ratio: 1/1;
+  object-fit: cover;
+}
+
+.carousel-caption {
+  bottom: 20rem;
+  z-index: 2;
+}
+
+.carousel-caption h5 {
+  font-size: 2.8125rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-top: 1.5625rem;
+  font-weight: 700;
+}
+
+.carousel-caption p {
+  width: 60%;
+  margin: auto;
+  font-size: 1.125rem;
+  line-height: 1.9;
+}
+
+.carousel-inner::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  z-index: 1;
+}
+
+
+.services .card-body i {
+  font-size: 3.125rem;
+}
+
+.services .card,
+.portfolio .card,
+.team .card {
+  transition: transform 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.services .card:hover,
+.portfolio .card:hover,
+.team .card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05),
+    0 10px 25px rgba(0, 0, 0, 0.1),
+    0 20px 40px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+}
+
+.portfolio .card img {
+  height: 25rem;
+  width: 100%;
+}
+
+.section-padding:nth-of-type(odd) {
+  background: #fff;
+}
+
+.team .card-body h3 {
+  font-size: 1.3rem;
+}
+
+.team .card-body i {
+  font-size: 1.25rem;
+}
+
+
+form {
+  border-radius: 0.8rem;
+  padding: 2rem;
+  width: 80%;
+}
+
+form textarea {
+  resize: none;
+}
+
+/* form .btn {
+  width: fit-content;
+  height: auto;
+} */
+
+/* responsive css */
+
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+  .carousel-caption {
+    bottom: 18rem;
+  }
+
+  .carousel-caption p {
+    width: 100%;
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .navbar-nav {
+    text-align: center;
+  }
+
+  .carousel-caption {
+    bottom: 20rem;
+  }
+
+  .carousel-caption h5 {
+    font-size: 1.1rem;
+  }
+
+  .carousel-caption a {
+    padding: 0.625rem 0.9375rem;
+  }
+
+  .carousel-caption p {
+    width: 100%;
+    line-height: 1.6;
+    font-size: 0.75rem;
+  }
+}
